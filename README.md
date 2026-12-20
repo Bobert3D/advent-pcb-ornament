@@ -7,7 +7,7 @@ Just a lil led fader! With Attiny1616 and SK6805MINI its loaded and ready to get
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9f7a65db-a3bd-487d-b962-050a54ac3039" />
 <img width="1723" height="992" alt="image" src="https://github.com/user-attachments/assets/4be530f8-0b16-4fc8-9872-ff1f0ee54998" />
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/878d1b79-5be8-41af-bfab-cb939646f82f" />
-
+<img width="1920" height="1200" alt="Screenshot 2026-12-20 3 04 24 PM" src="https://github.com/user-attachments/assets/f1c13b20-8182-467c-8d86-043aecc770fc">
 
 
 
@@ -23,5 +23,7 @@ Just a lil led fader! With Attiny1616 and SK6805MINI its loaded and ready to get
 | 6 | Capacitor | 100nF | C1-C6 | [311-1140-2-ND](https://www.digikey.com/en/products/detail/yageo/CC0805KRX7R9BB104/302874?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMAFnrQQySOmz4ipcJMkACAQDFGLdpBABVAX1YB5FAFkcaLAFceOMeJA11iNMzSILhDyMokA) | $0.18 |
 | 1 | Resistor | 330Ω, 0805 SMD | R1 | [311-330CRTR-ND](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07330RL/727866?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMADgCsCEMkjps%2BIqQrlJAAgDyACwC2WRi3aQQAVQF9WulAFkcaLAFceOMeJA0NHrHxYrIQ8jKJAA) | $0.10 |
 | 6 | LED | SK6812MINI, SMD | LED1-LED6 | [1528-4960-ND](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512) | $2.95 |
+| 5 | Custom PCB | 2-Layer FR-4, 55.81x46.52mm | PCB1 | [JLCPCB Quote](https://jlcpcb.com) | $5.34 |
+| 1 | Shipping | JLCPCB Shipping Estimate | N/A | [JLCPCB Quote](https://jlcpcb.com) | $3.12 |
 
-**Total Estimated Cost:** $12.96
+**Total Estimated Cost:** $21.00>

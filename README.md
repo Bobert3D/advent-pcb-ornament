@@ -3,6 +3,15 @@
 Just a lil led fader! With Attiny1616 and SK6805MINI its loaded and ready to get going! USBC power is allowed but no flyback is on design for batt safety! Thanks!
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1b3a1a69-36b3-4f5e-9c9c-ba7943c07fa2" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9f7a65db-a3bd-487d-b962-050a54ac3039" />
+<img width="1723" height="992" alt="image" src="https://github.com/user-attachments/assets/4be530f8-0b16-4fc8-9872-ff1f0ee54998" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/878d1b79-5be8-41af-bfab-cb939646f82f" />
+
+
+
+
+
 ## Bill of Materials (BOM)
 
 | Qty | Part Name | Specifications / Value | Reference | Source / Link | Est. Cost |

@@ -530,6 +530,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Battery_Cell"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "BT"
+				(at 2.54 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Battery_Cell"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 1.524 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 1.524 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single-cell battery"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "battery cell"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Battery_Cell_0_1"
+				(rectangle
+					(start -2.286 1.778)
+					(end 2.286 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.524 1.016)
+					(end 1.524 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.778) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 3.048) (xy 1.778 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.556) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Battery_Cell_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2035,6 +2212,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 162.56) (xy 132.08 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f926b8c-088e-45fe-a4fa-f9450defa815")
+	)
+	(wire
+		(pts
 			(xy 179.07 134.62) (xy 179.07 135.89)
 		)
 		(stroke
@@ -2315,6 +2502,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 165.1) (xy 137.16 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98ca0d86-77d9-4ee3-b09a-ab1d169ffbac")
+	)
+	(wire
+		(pts
 			(xy 88.9 36.83) (xy 88.9 50.8)
 		)
 		(stroke
@@ -2332,6 +2529,16 @@
 			(type default)
 		)
 		(uuid "9ea6572e-48ff-4a86-a564-d0a15a1f34aa")
+	)
+	(wire
+		(pts
+			(xy 151.13 167.64) (xy 151.13 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e049bb-e086-4b09-a4c0-aed4fcda6b35")
 	)
 	(wire
 		(pts
@@ -2392,6 +2599,16 @@
 			(type default)
 		)
 		(uuid "c30c57ba-56f7-45e6-8d95-96d8b32ac382")
+	)
+	(wire
+		(pts
+			(xy 151.13 165.1) (xy 144.78 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c478b55e-1641-4f7d-8899-49b99c7aa6d1")
 	)
 	(wire
 		(pts
@@ -2617,7 +2834,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19e372b4-0f03-4abb-a9ab-e82239ce870f")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR027"
 			(at 228.6 77.47 0)
 			(effects
 				(font
@@ -2667,7 +2884,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR025")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -2808,7 +3025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ed9dacb-3c8d-4cc4-ab9e-013bc73d70a8")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR017"
 			(at 176.53 50.8 0)
 			(effects
 				(font
@@ -2859,7 +3076,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR015")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -3075,7 +3292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "295f3fba-1952-480f-bd1c-0210cadc6d4e")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 144.78 20.32 0)
 			(effects
 				(font
@@ -3125,7 +3342,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -3209,7 +3426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3722f5bf-9d8c-408e-a46d-a567d30beb5a")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR026"
 			(at 232.41 50.8 0)
 			(effects
 				(font
@@ -3260,7 +3477,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR024")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -3335,6 +3552,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 132.08 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b703aa2-0c61-44c5-a286-d1eab21fb8ca")
+		(property "Reference" "#PWR010"
+			(at 132.08 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 132.08 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 132.08 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d88cde57-8fd3-4a52-938c-6e395ca983ee")
+		)
+		(instances
+			(project ""
+				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 144.78 71.12 0)
 		(unit 1)
@@ -3344,7 +3627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41aeddaf-d0d9-4faf-9334-d54f2ef45884")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR013"
 			(at 144.78 77.47 0)
 			(effects
 				(font
@@ -3394,7 +3677,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR012")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -3410,7 +3693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44a1fef0-161b-4bfd-8723-926ddb8fb8ed")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR018"
 			(at 172.72 77.47 0)
 			(effects
 				(font
@@ -3460,7 +3743,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR016")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -3476,7 +3759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5624cfad-444d-4552-a553-4a451c56b592")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR023"
 			(at 200.66 77.47 0)
 			(effects
 				(font
@@ -3526,7 +3809,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR021")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -3983,7 +4266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "834aa820-2083-41d3-a24e-7274611f2c96")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR021"
 			(at 200.66 20.32 0)
 			(effects
 				(font
@@ -4033,7 +4316,73 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR019")
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "894a7ea6-bc95-4ad2-9a80-e47c6e973021")
+		(property "Reference" "#PWR015"
+			(at 151.13 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 151.13 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "970aa8a1-ecb8-4d04-93b2-f04b55c8f651")
+		)
+		(instances
+			(project ""
+				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -4049,7 +4398,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b89a179-1c1a-461f-946a-72cd2c36a3d1")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR025"
 			(at 213.36 124.46 0)
 			(effects
 				(font
@@ -4100,7 +4449,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR023")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -4184,7 +4533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a07eacd3-a64f-4885-8e70-5b69b3acc371")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR024"
 			(at 213.36 121.92 0)
 			(effects
 				(font
@@ -4235,7 +4584,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR022")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4599,7 +4948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5e71b04-3da0-4879-843b-a724789c1e92")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR014"
 			(at 151.13 127 0)
 			(effects
 				(font
@@ -4649,7 +4998,7 @@
 		(instances
 			(project ""
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR013")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -4868,7 +5217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd3a1faa-429c-4172-934e-81659230c97b")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 148.59 50.8 0)
 			(effects
 				(font
@@ -4919,7 +5268,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -5140,6 +5489,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Battery_Cell")
+		(at 142.24 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc3854e6-817e-42a2-bc5c-b89f6c9a7897")
+		(property "Reference" "BT1"
+			(at 140.3985 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 140.3985 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53047-0210_1x02_P1.25mm_Vertical"
+			(at 140.716 165.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 140.716 165.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 142.24 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e1f2ff98-e953-46a9-96c4-bf3beca987bc")
+		)
+		(pin "2"
+			(uuid "8990b574-5504-4840-b303-3a4cb1226eb1")
+		)
+		(instances
+			(project ""
+				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 179.07 137.16 0)
 		(unit 1)
@@ -5149,7 +5566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc70da23-b5d1-4e46-91e1-2bcd72ef4755")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR019"
 			(at 179.07 143.51 0)
 			(effects
 				(font
@@ -5199,7 +5616,7 @@
 		(instances
 			(project ""
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR017")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -5215,7 +5632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "defd5bde-3179-451a-91f0-efe5d4c87eba")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR016"
 			(at 172.72 20.32 0)
 			(effects
 				(font
@@ -5265,7 +5682,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR014")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -5355,7 +5772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e586d3fe-318f-47e5-a893-69c1d4181195")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 198.12 110.49 0)
 			(effects
 				(font
@@ -5405,7 +5822,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR018")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5487,7 +5904,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0eccb02-f696-42e4-82d2-e2f47cefc705")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR022"
 			(at 204.47 50.8 0)
 			(effects
 				(font
@@ -5538,7 +5955,7 @@
 		(instances
 			(project "ornament-pcb"
 				(path "/e9eb50f6-a866-44c3-9352-80573db93cfc"
-					(reference "#PWR020")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)

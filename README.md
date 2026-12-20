@@ -26,4 +26,4 @@ Just a lil led fader! With Attiny1616 and SK6805MINI its loaded and ready to get
 | 5 | Custom PCB | 2-Layer FR-4, 55.81x46.52mm | PCB1 | [JLCPCB Quote](https://jlcpcb.com) | $5.34 |
 | 1 | Shipping | JLCPCB Shipping Estimate | N/A | [JLCPCB Quote](https://jlcpcb.com) | $3.12 |
 
-**Total Estimated Cost:** $21.00>
+**Total Estimated Cost:** $21.00
